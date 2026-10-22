@@ -279,7 +279,7 @@ body.dark-mode .body {
 }
 
 body.dark-mode .body::before {
-  background: url(images/hj.png) center/cover no-repeat;
+  background: url(images/hj.webp) center/cover no-repeat;
 }
 
 body.dark-mode .site-header {
